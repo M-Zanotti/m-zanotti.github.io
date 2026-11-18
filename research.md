@@ -19,7 +19,7 @@ description: "Working papers by Marco Zanotti on institutional investors, asset 
   </div>
   <p class="paper-presentations">Main Presentations: 7<sup>th</sup> Future of Financial Information Conference, WFA,
                                                      SGF Conference, 32<sup>nd</sup> Finance Forum, Trans-Atlantic Doctoral Conference, Annual Financial Markets and Liquidity Conference, 
-                                                     2<sup>th</sup> EDHEC AI & Finance Workshop, 3(f) Future Finance Fest, FMARC Doctoral Tutorial, HEC Paris PhD Workshop, SFI Research Days</p>
+                                                     2<sup>th</sup> EDHEC AI & Finance Workshop, 3(f) Future Finance Fest, FMARC Doctoral Tutorial, HEC Paris PhD Workshop, SFI Research Days, CEMFI Workshop on AI and Big Data</p>
   <details>
     <summary>Abstract</summary>
       <p>
@@ -79,7 +79,7 @@ description: "Working papers by Marco Zanotti on institutional investors, asset 
   <h3>Are New Technologies Replacing the Information Produced by Financial Markets?</h3>
   <p class="paper-authors">with <a href="https://sites.google.com/view/laurentfresard/home" target="_blank">Laurent Fr&eacute;sard</a></p>
   <p class="paper-presentations">Main Presentations: 8<sup>th</sup> Future of Financial Information Conference, EFA, BI-SHoF Asset Pricing Conference, FRR Conference (LLUI), 
-                                                     Alpine Finance Summit, Technology, Financial Services and Evolving Societal Needs Conference</p>
+                                                     Alpine Finance Summit, NBER Big Data and AI, Technology, Financial Services and Evolving Societal Needs Conference</p>
                                                        <details>
   <summary>Abstract</summary>
     <p>
