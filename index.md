@@ -4,6 +4,9 @@ title: Home
 permalink: /
 ---
 
+<!-- Cmd+K then V , to open the preview view in VStudio -->
+
+
 <section class="hero">
   <div class="hero-photo">
     <img src="{{ '/images/profile_2.jpg' | relative_url }}" alt="Marco Zanotti">
